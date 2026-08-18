@@ -1,0 +1,7 @@
+metric,latest_date,latest_value,baseline_mean,pct_change_vs_baseline,z_score,direction,severity,business_flag
+cac,2026-08-16,48.56,26.6036,82.5,9.19,up,high,concerning
+marketing_cost,2026-08-16,19521.63,9733.5557,100.6,9.1,up,high,concerning
+roas,2026-08-16,1.03,1.8743,-45.0,-5.42,down,high,concerning
+conversion_rate,2026-08-16,0.0242,0.0314,-22.8,-3.31,down,high,concerning
+refunds,2026-08-16,778.23,532.0486,46.3,3.16,up,high,concerning
+refund_rate,2026-08-16,0.0385,0.0294,31.0,2.35,up,medium,concerning

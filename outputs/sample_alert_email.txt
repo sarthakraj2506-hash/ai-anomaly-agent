@@ -1,0 +1,18 @@
+Subject: [Anomaly Alert] ShopFlow D2C — 6 concerning metric(s) on 2026-08-16
+
+Hi team,
+
+ShopFlow D2C anomaly alert for 2026-08-16. Rising unusually: cac ($48.56, +82.5% vs baseline), marketing cost ($19,521.63, +100.6% vs baseline), refunds ($778.23, +46.3% vs baseline). Falling unusually: roas (1.03x, -45.0% vs baseline), conversion rate (2.42%, -22.8% vs baseline). Acquisition cost pressure is increasing, so paid campaigns may need an immediate review. Refunds are elevated, which can erase margin even if top-line revenue looks fine. Recommended next checks: campaign targeting quality, landing-page/checkout funnel, and refund reasons for the last 7 days.
+
+Flagged metrics:
+- cac: up +82.5% vs 14-day baseline (z=+9.19, severity=high)
+- marketing_cost: up +100.6% vs 14-day baseline (z=+9.10, severity=high)
+- roas: down -45.0% vs 14-day baseline (z=-5.42, severity=high)
+- conversion_rate: down -22.8% vs 14-day baseline (z=-3.31, severity=high)
+- refunds: up +46.3% vs 14-day baseline (z=+3.16, severity=high)
+- refund_rate: up +31.0% vs 14-day baseline (z=+2.35, severity=medium)
+
+Please review campaigns, funnel conversion, and refund reasons today.
+
+- AI Anomaly Agent
+(Automated watcher for Excel business metrics)

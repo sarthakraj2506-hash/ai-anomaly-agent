@@ -1,0 +1,3 @@
+timestamp,date_checked,anomaly_count,emailed,subject,detail
+2026-08-18T17:00:11,2026-08-16,5,False,[Anomaly Alert] ShopFlow D2C — 5 concerning metric(s) on 2026-08-16,Live email disabled.
+2026-08-18T17:00:40,2026-08-16,6,False,[Anomaly Alert] ShopFlow D2C — 6 concerning metric(s) on 2026-08-16,Live email disabled.
